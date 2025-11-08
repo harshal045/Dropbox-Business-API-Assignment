@@ -1,0 +1,11 @@
+# Ignore environment and credential files
+.env
+
+# Ignore compiled class files
+*.class
+
+# Ignore library files if not needed
+lib/
+
+# Ignore VS Code workspace settings
+.vscode/

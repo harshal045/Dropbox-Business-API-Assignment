@@ -16,7 +16,7 @@ It retrieves team member details through the `/team/members/list` endpoint using
 
 ### 🔐 **Authentication**
 - Dropbox OAuth 2.0 access token generated from the Developer Console.  
-- Scopes used: `team_info.read`, `team_data.member`, `events.read`, `account_info.read`.  
+- Scopes used: `team_info.read`, `team_data.member`, `events.read`, `account_info.read` `members.read`.  
 - Token stored securely in `.env` and loaded dynamically using `java-dotenv` — **never hardcoded**.  
 
 ---

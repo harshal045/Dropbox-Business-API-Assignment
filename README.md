@@ -16,7 +16,7 @@ It retrieves team member details through the `/team/members/list` endpoint using
 
 ### 🔐 **Authentication**
 - Dropbox OAuth 2.0 access token generated from the Developer Console.  
-- Scopes used: `team_info.read`, `team_data.member`, `events.read`, `account_info.read` `members.read`.  
+- Scopes used: `team_info.read`, `team_data.member`, `events.read`, `account_info.read`, `members.read`.  
 - Token stored securely in `.env` and loaded dynamically using `java-dotenv` — **never hardcoded**.  
 
 ---
@@ -89,9 +89,43 @@ If the status code is `200`, it indicates a successful API call.
 **✅ Output Example:**
 ```json
 {
-  "members": [],
-  "has_more": false
+    "members": [
+        {
+            "profile": {
+                "team_member_id": "dbmid:AABAXVOyPOQK23mhQnRG5Qvr0N43EdyXZG8",
+                "account_id": "dbid:AADmd41vjdSSoa4cTThk5nuu4inQW5qJCBw",
+                "email": "harshalpatel45678@gmail.com",
+                "email_verified": true,
+                "secondary_emails": [],
+                "status": {
+                    ".tag": "active"
+                },
+                "name": {
+                    "given_name": "Harshal",
+                    "surname": "Patel",
+                    "familiar_name": "Harshal",
+                    "display_name": "Harshal Patel",
+                    "abbreviated_name": "HP"
+                },
+                "membership_type": {
+                    ".tag": "full"
+                },
+                "joined_on": "2025-11-08T07:10:38Z",
+                "groups": [
+                    "g:dc137a89fab0635a0000000000000003"
+                ],
+                "member_folder_id": "13224115153",
+                "root_folder_id": "13234324433"
+            },
+            "role": {
+                ".tag": "team_admin"
+            }
+        }
+    ],
+    "cursor": "AAAUEqlHJuwBdby8F1KmhPIWOZCGJ-ULH7BQG9siaf1nDV9gRI2LlyMSi5cuS4rA6yYoVA_JeS-DLkYIRSfq6ynvVJaBDZv6ku286fv_0_VccQ",
+    "has_more": false
 }
+
 ```
 
 ---
